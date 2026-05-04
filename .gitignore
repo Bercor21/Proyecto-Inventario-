@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vsidx
+
+# Compilados
+bin/
+obj/
+
+# Bases de datos locales
+*.db
+*.sqlite
+
+# Logs
+*.log  
